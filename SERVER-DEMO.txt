@@ -1,0 +1,44 @@
+
+> lipat-orang-lidi@0.1.0 play
+> tsx apps/server/src/cli/play.ts
+
+room EXQ5X · http://127.0.0.1:45185
+alpha = seat A · beta = seat B
+
+phase  placement
+phase  memorise
+phase  rps
+phase  turn
+phase  reveal
+turn  1  B  HIT A2  A 4 · B 5
+phase  turn
+phase  reveal
+turn  2  A  HIT B3  A 4 · B 4
+phase  turn
+phase  reveal
+turn  3  B  MISS  A 4 · B 4
+phase  turn
+phase  reveal
+turn  4  A  HIT B5  A 4 · B 3
+phase  turn
+phase  reveal
+turn  5  B  HIT A1  A 3 · B 3
+phase  turn
+phase  reveal
+turn  6  A  HIT B4  A 3 · B 2
+phase  turn
+phase  reveal
+turn  7  B  HIT A4  A 2 · B 2
+phase  turn
+phase  reveal
+turn  8  A  HIT B1  A 2 · B 1
+phase  turn
+phase  reveal
+turn  9  B  HIT A3  A 1 · B 1
+phase  turn
+phase  reveal
+turn 10  A  HIT B2  A 1 · B 0
+phase  over — winner A
+
+frames: 10 shots · both seats connected
+tokens: alpha issued · beta issued

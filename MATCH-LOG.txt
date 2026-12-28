@@ -1,0 +1,77 @@
+── seed 7 ──────────────────────────────
+place      A 5 · B 5 — both ready, nothing visible
+memorise   10 s — one look at the whole sheet, then covered
+rps        A paper · B scissors → B marks first
+turn  1    B (903,288) → (97,288)  MISS   A 5 · B 5
+turn  2    A (266,344) → (734,344)  HIT B5   A 5 · B 4
+turn  3    B (913,104) → (87,104)  HIT A1   A 4 · B 4
+turn  4    A (272,121) → (728,121)  HIT B2   A 4 · B 3
+turn  5    B (727,106) → (273,106)  MISS   A 4 · B 3
+turn  6    A (449,293) → (551,293)  MISS   A 4 · B 3
+turn  7    B (923,321) → (77,321)  HIT A4   A 3 · B 3
+turn  8    A (185,122) → (815,122)  HIT B3   A 3 · B 2
+turn  9    B (828,129) → (172,129)  MISS   A 3 · B 2
+turn 10    A (459,274) → (541,274)  MISS   A 3 · B 2
+turn 11    B (688,97) → (312,97)  HIT A3   A 2 · B 2
+turn 12    A (419,360) → (581,360)  MISS   A 2 · B 2
+turn 13    B (777,108) → (223,108)  HIT A2   A 1 · B 2
+turn 14    A (397,296) → (603,296)  MISS   A 1 · B 2
+turn 15    B (792,321) → (208,321)  HIT A5   A 0 · B 2
+over       B wins with 2 standing (A 0) · 15 turns · hits A 3/7, B 5/8
+
+── seed 42 ──────────────────────────────
+place      A 5 · B 5 — both ready, nothing visible
+memorise   10 s — one look at the whole sheet, then covered
+rps        A scissors · B scissors — tie, again
+rps        A scissors · B paper → A marks first
+turn  1    A (161,126) → (839,126)  HIT B3   A 5 · B 4
+turn  2    B (795,90) → (205,90)  HIT A2   A 4 · B 4
+turn  3    A (282,79) → (718,79)  HIT B2   A 4 · B 3
+turn  4    B (898,83) → (102,83)  HIT A1   A 3 · B 3
+turn  5    A (367,160) → (633,160)  MISS   A 3 · B 3
+turn  6    B (678,120) → (322,120)  HIT A3   A 2 · B 3
+turn  7    A (328,300) → (672,300)  MISS   A 2 · B 3
+turn  8    B (908,342) → (92,342)  HIT A4   A 1 · B 3
+turn  9    A (391,87) → (609,87)  HIT B1   A 1 · B 2
+turn 10    B (819,353) → (181,353)  MISS   A 1 · B 2
+turn 11    A (307,361) → (693,361)  HIT B5   A 1 · B 1
+turn 12    B (799,307) → (201,307)  HIT A5   A 0 · B 1
+over       B wins with 1 standing (A 0) · 12 turns · hits A 4/6, B 5/6
+
+── seed 2026 ──────────────────────────────
+place      A 5 · B 5 — both ready, nothing visible
+memorise   10 s — one look at the whole sheet, then covered
+rps        A rock · B scissors → A marks first
+turn  1    A (290,123) → (710,123)  HIT B2   A 5 · B 4
+turn  2    B (778,70) → (222,70)  MISS   A 5 · B 4
+turn  3    A (482,125) → (518,125)  MISS   A 5 · B 4
+turn  4    B (754,285) → (246,285)  MISS   A 5 · B 4
+turn  5    A (268,343) → (732,343)  MISS   A 5 · B 4
+turn  6    B (785,89) → (215,89)  HIT A2   A 4 · B 4
+turn  7    A (388,140) → (612,140)  MISS   A 4 · B 4
+turn  8    B (764,288) → (236,288)  MISS   A 4 · B 4
+turn  9    A (301,302) → (699,302)  MISS   A 4 · B 4
+turn 10    B (642,115) → (358,115)  MISS   A 4 · B 4
+turn 11    A (168,133) → (832,133)  MISS   A 4 · B 4
+turn 12    B (671,67) → (329,67)  MISS   A 4 · B 4
+turn 13    A (301,371) → (699,371)  HIT B5   A 4 · B 3
+turn 14    B (749,360) → (251,360)  MISS   A 4 · B 3
+turn 15    A (386,118) → (614,118)  MISS   A 4 · B 3
+turn 16    B (788,339) → (212,339)  HIT A5   A 3 · B 3
+turn 17    A (433,356) → (567,356)  HIT B4   A 3 · B 2
+turn 18    B (942,315) → (58,315)  MISS   A 3 · B 2
+turn 19    A (383,111) → (617,111)  MISS   A 3 · B 2
+turn 20    B (953,75) → (47,75)  MISS   A 3 · B 2
+turn 21    A (401,85) → (599,85)  MISS   A 3 · B 2
+turn 22    B (941,134) → (59,134)  MISS   A 3 · B 2
+turn 23    A (440,133) → (560,133)  MISS   A 3 · B 2
+turn 24    B (886,339) → (114,339)  HIT A4   A 2 · B 2
+turn 25    A (430,107) → (570,107)  HIT B1   A 2 · B 1
+turn 26    B (686,138) → (314,138)  HIT A3   A 1 · B 1
+turn 27    A (178,148) → (822,148)  MISS   A 1 · B 1
+turn 28    B (916,59) → (84,59)  MISS   A 1 · B 1
+turn 29    A (161,107) → (839,107)  HIT B3   A 1 · B 0
+over       A wins with 1 standing (B 0) · 29 turns · hits A 5/15, B 4/14
+
+3 matches · avg 18.7 turns · hit rate 46% · first-mover won 2/3
+arena 1000×750 · hit radius 30 · 5 lives each

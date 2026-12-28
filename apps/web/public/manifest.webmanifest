@@ -1,0 +1,19 @@
+{
+  "name": "Lipat Orang Lidi",
+  "short_name": "Lipat",
+  "description": "A paper-folding duel for two players.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e9dfcc",
+  "theme_color": "#e9dfcc",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

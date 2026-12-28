@@ -1,0 +1,26 @@
+{
+  "name": "lipat-orang-lidi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sim": "tsx packages/engine/src/cli/simulate.ts",
+    "dev:server": "tsx apps/server/src/index.ts",
+    "play": "tsx apps/server/src/cli/play.ts",
+    "dev:web": "npm run dev --workspace @lol/web",
+    "build:web": "npm run build --workspace @lol/web",
+    "typecheck": "tsc -p packages/engine/tsconfig.json --noEmit && tsc -p apps/server/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
